@@ -1,0 +1,4 @@
+numpy           # Math operations
+pandas          # Data processing
+matplotlib      # Data visualization
+scikit-learn    # Machine learning
